@@ -35,7 +35,7 @@ La structure d’une tâche est la suivante:
 Le __nom du dossier__ contenant la tâche doit obligatoirement suivre le format M{XX}Q{YY}_{Name} avec:
 * {XX}, le numéro de la mission auquel se rapporte la tâche INGInious. [La liste des sujets des missions est reprise ci-dessous](#sujet-des-missions).
 
-        /!\ Bien mettre deux chiffres pour {XX}, par exemple: 01 et non 1
+        /!\ Bien mettre deux chiffres pour {XX},{YY} par exemple: 01 et non 1
 
 * {YY}, le numéro de la question.
  

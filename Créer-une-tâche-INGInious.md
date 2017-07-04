@@ -77,4 +77,18 @@ Il contient les infos utiles à la compilation.
 *  “nexercice”: le nombre d’exercices à faire dans la tâche
 *  “corr”: vaut 0 lorsqu’il n’y a pas de fichier de correction à compiler
 *  “exercice” : Nom de l’exercice. C’est lui qui est utilisé pour la nomenclature des fichiers Java
- 
+
+# Annexes
+
+## Sujet des missions:
+1. Mise en route
+2. Bases de programmation en Java
+3. Méthodes et sous-routines
+4. Chaînes de caractères
+5. Tableaux
+6. Classes et objets
+7. Extension et héritage
+8. Interfaces
+9. Fichiers
+10. Arraylist
+11. Structures chaînées

@@ -20,7 +20,7 @@ Pour vous simplifiez la vie le dossier Template est à votre disposition. Il con
  
 La structure d’une tâche est la suivante:
  
-    M{XX}QYY_{Name}
+    {nomDuDossier}
     |  student
     |  | {exercice}.java
     |  | {exercice}Corr.java
@@ -32,7 +32,7 @@ La structure d’une tâche est la suivante:
         /!\ La structure décrite ci-dessus doit absolument être respectée 
         sous peine d’être refusée par les tests automatiques.
  
-Le __nom du dossier__ contenant la tâche doit obligatoirement suivre le format M{XX}Q{YY}_{Name} avec:
+Le {nomDuDossier} contenant la tâche doit obligatoirement suivre le format *M{XX}Q{YY}_{Name}* avec:
 * {XX}, le numéro de la mission auquel se rapporte la tâche INGInious. [La liste des sujets des missions est reprise ci-dessous](#sujet-des-missions).
 
         /!\ Bien mettre deux chiffres pour {XX},{YY} par exemple: 01 et non 1
@@ -65,6 +65,8 @@ Le __dossier student__ contient les fichiers suivants:
     ```
     Le code écrit par l'étudiant remplacera "@@q1@@".
  
+{exercice} doit suivre le format *M{XX}Q{YY}*. C'est donc le même nom que {nomDuDossier} avec la partie *_{Name}* en moins
+
 ## Le fichier run 
 Il permet de lancer la suite de test et les différents scripts. C’est dans ce script que vous trouverez la documentation sur les différents fichiers à avoir. 
 

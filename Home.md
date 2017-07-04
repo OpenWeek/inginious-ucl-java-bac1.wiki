@@ -1,3 +1,5 @@
+Ce répo reprend l'ensemble des exercices destiné aux étudiants du cours [LSFAB1401](https://uclouvain.be/cours-2017-LFSAB1401) de l'UCL et réalisable sur la plateforme INGInious.
+
 # Installer INGInious
 
 Ouvrez ce [lien](https://github.com/OpenWeek/vagrant-ow2017#installer-et-lancer-la-vm) et suivez les instructions
@@ -105,6 +107,7 @@ Il contient les infos utiles à la compilation.
 
 # Annexes
 
+tiré du moodle du [cours 1401 de l'ucl](https://uclouvain.be/cours-2017-LFSAB1401)
 ## Sujet des missions:
 1. Mise en route
 2. Bases de programmation en Java

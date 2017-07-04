@@ -23,7 +23,7 @@ La structure d’une tâche est la suivante:
  
 * {Name}, le nom de la tâche. Il commence par une majuscule et suit la notation [camelcase](https://fr.wikipedia.org/wiki/Camel_case).
 
-## Le dossier student
+# Le dossier student
 
 Le __dossier student__ contient les fichiers suivants:
  

@@ -46,7 +46,8 @@ Le __nom du dossier__ contenant la tâche doit obligatoirement suivre le format 
 Le __dossier student__ contient les fichiers suivants:
  
 * {exercice}.java, la suite de test à appliquer au code de l’étudiant.
-    Vous pouvez reprendre la méthode main() générique, déjà utilisée pour les tests déjà présents et rajouter vos tests dans le fichier avec la balise @Test de JUnit pour qu’ils soient exécutés par la méthode.
+
+    >Vous pouvez reprendre la méthode main() générique, déjà utilisée pour les tests déjà présents et rajouter vos tests dans le fichier avec la balise @Test de JUnit pour qu’ils soient exécutés par la méthode.
  
 * {exercice}Corr.java, une réponse possible à la mission.
  

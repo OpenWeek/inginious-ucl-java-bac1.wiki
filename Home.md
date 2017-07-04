@@ -33,7 +33,7 @@ La structure d’une tâche est la suivante:
         sous peine d’être refusée par les tests automatiques.
  
 Le __nom du dossier__ contenant la tâche doit obligatoirement suivre le format M{XX}Q{YY}_{Name} avec:
-* {XX}, le numéro de la mission auquel se rapporte la tâche INGInious. La liste des sujets des missions est reprise ci-dessous.
+* {XX}, le numéro de la mission auquel se rapporte la tâche INGInious. [La liste des sujets des missions est reprise ci-dessous](#sujet-des-missions).
 
         /!\ Bien mettre deux chiffres pour {XX}, par exemple: 01 et non 1
 
@@ -115,5 +115,4 @@ Il contient les infos utiles à la compilation.
 9. Fichiers
 10. Arraylist
 11. Structures chaînées
-
 

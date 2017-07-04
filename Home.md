@@ -105,7 +105,6 @@ Il contient les infos utiles à la compilation.
 
 # Annexes
 
-tiré du moodle du [cours 1401 de l'ucl](https://uclouvain.be/cours-2017-LFSAB1401)
 ## Sujet des missions:
 1. Mise en route
 2. Bases de programmation en Java

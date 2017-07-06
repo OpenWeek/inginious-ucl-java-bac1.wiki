@@ -54,7 +54,7 @@ Le __dossier student__ contient les fichiers suivants:
 # Le fichier run 
 Il permet de lancer la suite de test et les différents scripts. C’est dans ce script que vous trouverez la documentation sur les différents fichiers à avoir. 
 
-        /!\ **Ne pas changer** (sauf raison motivée)
+        /!\ __Ne pas changer__ (sauf raison motivée)
  
 # Le fichier task.yamal
 Il contient toutes les infos relatives à la tâches INGInious tel que les auteurs,le nom de la tâche, les questions… 

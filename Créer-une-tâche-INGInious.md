@@ -14,7 +14,7 @@ La structure d’une tâche est la suivante:
         /!\ La structure minimale décrite ci-dessus doit absolument être respectée 
         sous peine d’être refusée par les tests automatiques.
  
-* en cas de qcm, seul le document task.yaml doit être présent 
+* en cas de qcm, seul le document task.yaml doit être présent. Un dossier "public" contenant des images à ajouter dans l'exercice peut éventuellement être rajouté.
 
 {nomTache} doit obligatoirement suivre le format **M{XX}Q{YY}_{Name}** avec:
 * {XX}, le numéro de la mission auquel se rapporte la tâche INGInious. [La liste des sujets des missions est reprise ci-dessous](#sujet-des-missions).

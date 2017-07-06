@@ -33,7 +33,7 @@ Le __dossier student__ contient les fichiers suivants:
 
     >Vous pouvez reprendre la méthode main() générique, déjà utilisée pour les tests déjà présents et rajouter vos tests dans le fichier avec la balise @Test de JUnit pour qu’ils soient exécutés par la méthode.
  
-* {exercice}Corr.java, une réponse possible à la mission.
+* {exercice}Corr.java, une réponse possible à la mission. Ne négligez pas ce fichier, il sera testé et pourrait être responsable d'un refus de votre tâche.
  
 * {exercice}Vide.java, le fichier dans lequel sera insérée la soumission de l’étudiant. Voici un exemple de ce type de fichier:
  

@@ -80,7 +80,7 @@ Il contient les infos utiles à la compilation.
 *  “corr”: vaut 0 lorsqu’il n’y a pas de fichier de correction à compiler
 *  “exercice” : Nom de l’exercice. C’est lui qui est utilisé pour la nomenclature des fichiers Java
 
-Pour plus d'informations sur la conception des tâches, vous pouvez consulter la [documentation officielle](http://inginious.readthedocs.io/en/v0.4/teacher_doc/create_task.html)
+>Pour plus d'informations sur la conception des tâches, vous pouvez consulter la [documentation officielle](http://inginious.readthedocs.io/en/v0.4/teacher_doc/create_task.html)
 
 # Annexes
 

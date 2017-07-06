@@ -47,7 +47,7 @@ Le __dossier student__ contient les fichiers suivants:
         }
     }
     ```
-    Le code écrit par l'étudiant remplacera "@@q1@@".
+    >Le code écrit par l'étudiant remplacera "@@q1@@".
  
 {exercice} doit suivre le format **M{XX}Q{YY}**. C'est donc le même nom que {nomTache} avec la partie **_{Name}** en moins.
 

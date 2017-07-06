@@ -1,1 +1,1 @@
-Suivez ce [lien](http://inginious.readthedocs.io/en/v0.4/).
+Les informations nécessaire se trouvent sur ce [lien](http://inginious.readthedocs.io/en/v0.4/) de la documentation officielle.

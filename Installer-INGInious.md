@@ -1,1 +1,1 @@
-Ouvrez ce [lien](https://github.com/OpenWeek/vagrant-ow2017#installer-et-lancer-la-vm) et suivez les instructions
+Suivez ce [lien](http://inginious.readthedocs.io/en/v0.4/).

@@ -1,0 +1,5 @@
+1.[Home](https://github.com/OpenWeek/inginious-ucl-java-bac1/wiki)
++ [Structure du repo](https://github.com/OpenWeek/inginious-ucl-java-bac1/wiki/Structure-du-repo)
++ [Installer INGInious](https://github.com/OpenWeek/inginious-ucl-java-bac1/wiki/Installer-INGInious)
++ [Créer une tâche INGInious](https://github.com/OpenWeek/inginious-ucl-java-bac1/wiki/Cr%C3%A9er-une-t%C3%A2che-INGInious)
++ [Bonnes pratiques](https://github.com/OpenWeek/inginious-ucl-java-bac1/wiki/Bonnes-pratiques-%C3%A0-respecter)

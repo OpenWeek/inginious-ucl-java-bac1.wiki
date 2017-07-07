@@ -56,7 +56,7 @@ Il permet de lancer la suite de test et les différents scripts. C’est dans ce
 
         /!\ __Ne pas changer__ (sauf raison motivée)
  
-# Le fichier task.yamal
+# Le fichier task.yaml
 Il contient toutes les infos relatives à la tâches INGInious tel que les auteurs,le nom de la tâche, les questions… 
  
 Ouvrez le et suivez les instructions du début du documents.

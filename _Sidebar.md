@@ -5,4 +5,5 @@
     * [Le dossier student](Créer-une-tâche-INGInious#le-dossier-student)
     * [Le fichier run](Créer-une-tâche-INGInious#le-fichier-run)
     * [Le fichier task.yaml](Créer-une-tâche-INGInious#le-fichier-taskyaml)
+    * [Le fichier config.json](Créer-une-tâche-INGInious#le-fichier-configjson)
 + [Bonnes pratiques](Bonnes-pratiques-%C3%A0-respecter)

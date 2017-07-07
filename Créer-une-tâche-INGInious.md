@@ -38,7 +38,7 @@ Le __dossier student__ contient les fichiers suivants:
 * {exercice}Vide.java, le fichier dans lequel sera insérée la soumission de l’étudiant. Voici un exemple de ce type de fichier:
  
     ```javascript
-    public class M1Q7Stu {
+    public class M01Q07Stu {
        // Code a verifier
        public static int sumFirstEvenIntegers(int n){
             int sum = 0;

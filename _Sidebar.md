@@ -3,4 +3,5 @@
 + [Installer INGInious](Installer-INGInious)
 + [Créer une tâche INGInious](Cr%C3%A9er-une-t%C3%A2che-INGInious)
     * [Le dossier student](Créer-une-tâche-INGInious#le-dossier-student)
+    * [Le dossier student](Créer-une-tâche-INGInious#le-fichier-run)
 + [Bonnes pratiques](Bonnes-pratiques-%C3%A0-respecter)

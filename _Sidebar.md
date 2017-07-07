@@ -6,4 +6,6 @@
     * [Le fichier run](Créer-une-tâche-INGInious#le-fichier-run)
     * [Le fichier task.yaml](Créer-une-tâche-INGInious#le-fichier-taskyaml)
     * [Le fichier config.json](Créer-une-tâche-INGInious#le-fichier-configjson)
+    * [Annexes](Créer-une-tâche-INGInious#annexes)
+       - [Sujet de mission](Créer-une-tâche-INGInious#sujet-des-missions)
 + [Bonnes pratiques](Bonnes-pratiques-%C3%A0-respecter)

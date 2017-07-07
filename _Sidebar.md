@@ -4,5 +4,5 @@
 + [Créer une tâche INGInious](Cr%C3%A9er-une-t%C3%A2che-INGInious)
     * [Le dossier student](Créer-une-tâche-INGInious#le-dossier-student)
     * [Le fichier run](Créer-une-tâche-INGInious#le-fichier-run)
-    * [Le fichier task.yaml](Créer-une-tâche-INGInious#le-fichier-task.yaml)
+    * [Le fichier task.yaml](Créer-une-tâche-INGInious#le-fichier-taskyaml)
 + [Bonnes pratiques](Bonnes-pratiques-%C3%A0-respecter)

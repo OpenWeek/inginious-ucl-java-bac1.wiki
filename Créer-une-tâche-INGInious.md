@@ -71,6 +71,9 @@ Ouvrez le et suivez les instructions du début du documents.
 * "::" permet d'afficher un bloc de code. Le code doit  être séparé de "::" par une ligne vide et être indenté par rapport à "::"
 * ".. code-block:: java correspond à "::" mais avec la précision qu'il doit le mettre en couleur en fonction de la syntaxe java
 
+## Ajouter des images dans une tâche
+Il est possible d'afficher une ou plusieurs images dans l'énoncé d'une question inginious. Pour ce faire, vous pouvez ajouter un dossier "public" dans l'arborescence du dossier de votre tâche, il contiendra les images que vous désirez afficher.
+
 # Le fichier config.json
 Il contient les infos utiles à la compilation.
 

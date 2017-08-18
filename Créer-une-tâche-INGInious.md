@@ -89,7 +89,8 @@ Le dossier ressemblera à ceci:
     |  config.json
 
 
-        Conseil: optez pour un nom décrivant en quelques mots le contenu de l'image et suivez la convention camel case dans son écriture.
+        >Conseil: optez pour un nom décrivant en quelques mots le contenu de l'image et 
+suivez la convention camel case dans son écriture.
 
 Il ne reste plus qu'à modifier le fichier "task.yaml". Insérez le bloc de code suivant dans votre description, sous la balise "context", à l'endroit où vous désirez afficher votre image:
 

@@ -5,6 +5,7 @@
     * [Le dossier student](Créer-une-tâche-INGInious#le-dossier-student)
     * [Le fichier run](Créer-une-tâche-INGInious#le-fichier-run)
     * [Le fichier task.yaml](Créer-une-tâche-INGInious#le-fichier-taskyaml)
+       - [Ajouter des images dans une tâche](Créer-une-tâche-INGInious#ajouter-des-images-dans-une-tâche)
     * [Le fichier config.json](Créer-une-tâche-INGInious#le-fichier-configjson)
     * [Annexes](Créer-une-tâche-INGInious#annexes)
        - [Sujet de mission](Créer-une-tâche-INGInious#sujet-des-missions)

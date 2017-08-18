@@ -74,6 +74,30 @@ Ouvrez le et suivez les instructions du début du documents.
 ## Ajouter des images dans une tâche
 Il est possible d'afficher une ou plusieurs images dans l'énoncé d'une question inginious. Pour ce faire, vous pouvez ajouter un dossier "public" dans l'arborescence du dossier de votre tâche, il contiendra les images que vous désirez afficher.
 
+Le dossier ressemblera à ceci:
+
+    {nomTache}
+    |  public
+    |  | {nom_image1}.png
+    |  | {nom_image2}.png
+    |  student
+    |  | {exercice}.java
+    |  | {exercice}Corr.java
+    |  | {exercice}Vide.java
+    |  run
+    |  task.yaml
+    |  config.json
+
+        Conseil: optez pour un nom décrivant en quelques mots le contenu de l'image et suivez la convention camel case dans son écriture.
+
+Il ne reste plus qu'à modifier le fichier "task.yaml". Insérez le bloc de code suivant dans votre description, sous la balise "context":
+
+     .. image:: {nom_de_la_tâche}/{nom_image}.png
+        :height: {hauteur_de_l'image_en_pixel}px
+        :width: {largeur_de_l'image_en_pixel}px
+        :scale: {facteur_d'échelle}%
+
+
 # Le fichier config.json
 Il contient les infos utiles à la compilation.
 

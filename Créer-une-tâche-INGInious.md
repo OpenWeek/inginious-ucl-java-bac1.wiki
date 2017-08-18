@@ -88,9 +88,10 @@ Le dossier ressemblera à ceci:
     |  task.yaml
     |  config.json
 
+
         Conseil: optez pour un nom décrivant en quelques mots le contenu de l'image et suivez la convention camel case dans son écriture.
 
-Il ne reste plus qu'à modifier le fichier "task.yaml". Insérez le bloc de code suivant dans votre description, sous la balise "context":
+Il ne reste plus qu'à modifier le fichier "task.yaml". Insérez le bloc de code suivant dans votre description, sous la balise "context", à l'endroit où vous désirez afficher votre image:
 
      .. image:: {nom_de_la_tâche}/{nom_image}.png
         :height: {hauteur_de_l'image_en_pixel}px

@@ -1,4 +1,4 @@
-Pour vous simplifiez la vie le dossier Template est à votre disposition. Il contient un caneva nommé {exercice} ainsi qu'un exemple réel de code. Toute donnée entre accolade doit être remplacée selon les critères décrits ci-bas.
+Pour vous simplifier la vie le dossier Template est à votre disposition. Il contient un caneva nommé {exercice} ainsi qu'un exemple réel de code. Toute donnée entre accolade doit être remplacée selon les critères décrits ci-bas.
  
 La structure d’une tâche est la suivante:
  
